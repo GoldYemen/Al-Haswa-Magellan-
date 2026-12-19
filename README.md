@@ -10,7 +10,7 @@
 
 
 
-الموقع الرسمي للمشروع: https://al-haswa-magellan-website.vercel.app/
+الموقع الرسمي للمشروع:  al-haswa-magellan-website.vercel.app
 
 
 </div>---
